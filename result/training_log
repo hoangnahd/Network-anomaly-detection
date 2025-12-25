@@ -1,0 +1,112 @@
+
+🧾 Epoch 1/30
+Train Loss: 0.002665, Val Loss: 0.005749
+AUC-ROC: 0.7446, Precision: 0.5152, Recall: 0.9280, F1-Score: 0.6626
+Learning Rate: 0.000997, KLD Weight: 0.0001
+Epoch duration: 329.59s, Estimated remaining: 159.3 min
+------------------------------------------------------------
+
+🧾 Epoch 2/30
+Train Loss: -0.001661, Val Loss: 0.009035
+AUC-ROC: 0.7493, Precision: 0.5247, Recall: 0.9118, F1-Score: 0.6661
+Learning Rate: 0.000988, KLD Weight: 0.0003
+Epoch duration: 342.06s, Estimated remaining: 156.7 min
+------------------------------------------------------------
+
+🧾 Epoch 3/30
+Train Loss: -0.002946, Val Loss: 0.013709
+AUC-ROC: 0.7247, Precision: 0.4922, Recall: 0.9159, F1-Score: 0.6403
+Learning Rate: 0.000973, KLD Weight: 0.0004
+Epoch duration: 342.14s, Estimated remaining: 152.1 min
+------------------------------------------------------------
+
+🧾 Epoch 4/30
+Train Loss: -0.002840, Val Loss: 0.019971
+AUC-ROC: 0.7466, Precision: 0.5145, Recall: 0.9149, F1-Score: 0.6586
+Learning Rate: 0.000952, KLD Weight: 0.0005
+Epoch duration: 344.42s, Estimated remaining: 147.1 min
+------------------------------------------------------------
+
+🧾 Epoch 5/30
+Train Loss: -0.001293, Val Loss: 0.028555
+AUC-ROC: 0.7573, Precision: 0.5283, Recall: 0.9099, F1-Score: 0.6685
+Learning Rate: 0.000926, KLD Weight: 0.0007
+Epoch duration: 341.98s, Estimated remaining: 141.7 min
+------------------------------------------------------------
+
+🧾 Epoch 6/30
+Train Loss: 0.001041, Val Loss: 0.039299
+AUC-ROC: 0.7457, Precision: 0.5275, Recall: 0.9195, F1-Score: 0.6704
+Learning Rate: 0.000895, KLD Weight: 0.0008
+Epoch duration: 341.63s, Estimated remaining: 136.1 min
+------------------------------------------------------------
+
+🧾 Epoch 7/30
+Train Loss: 0.004290, Val Loss: 0.044910
+AUC-ROC: 0.7502, Precision: 0.5470, Recall: 0.8897, F1-Score: 0.6775
+Learning Rate: 0.000858, KLD Weight: 0.0009
+Epoch duration: 344.33s, Estimated remaining: 130.7 min
+------------------------------------------------------------
+
+🧾 Epoch 8/30
+Train Loss: 0.007193, Val Loss: 0.054659
+AUC-ROC: 0.7497, Precision: 0.5105, Recall: 0.9522, F1-Score: 0.6646
+Learning Rate: 0.000818, KLD Weight: 0.0011
+Epoch duration: 344.90s, Estimated remaining: 125.2 min
+------------------------------------------------------------
+
+🧾 Epoch 9/30
+Train Loss: 0.009085, Val Loss: 0.061938
+AUC-ROC: 0.7529, Precision: 0.5274, Recall: 0.9063, F1-Score: 0.6668
+Learning Rate: 0.000773, KLD Weight: 0.0012
+Epoch duration: 345.50s, Estimated remaining: 119.6 min
+------------------------------------------------------------
+
+🧾 Epoch 10/30
+Train Loss: 0.007151, Val Loss: 0.047688
+AUC-ROC: 0.7259, Precision: 0.5067, Recall: 0.9194, F1-Score: 0.6533
+Learning Rate: 0.000726, KLD Weight: 0.0013
+Epoch duration: 347.12s, Estimated remaining: 114.1 min
+------------------------------------------------------------
+
+🧾 Epoch 11/30
+Train Loss: 0.001513, Val Loss: 0.068050
+AUC-ROC: 0.7413, Precision: 0.5268, Recall: 0.8324, F1-Score: 0.6452
+Learning Rate: 0.000676, KLD Weight: 0.0015
+Epoch duration: 340.78s, Estimated remaining: 108.4 min
+------------------------------------------------------------
+
+🧾 Epoch 12/30
+Train Loss: -0.001790, Val Loss: 0.048280
+AUC-ROC: 0.7376, Precision: 0.5029, Recall: 0.9229, F1-Score: 0.6510
+Learning Rate: 0.000623, KLD Weight: 0.0016
+Epoch duration: 340.85s, Estimated remaining: 102.6 min
+------------------------------------------------------------
+
+🧾 Epoch 13/30
+Train Loss: 0.008342, Val Loss: 0.051777
+AUC-ROC: 0.7612, Precision: 0.5413, Recall: 0.8967, F1-Score: 0.6750
+Learning Rate: 0.000569, KLD Weight: 0.0017
+Epoch duration: 338.69s, Estimated remaining: 96.9 min
+------------------------------------------------------------
+
+🧾 Epoch 14/30
+Train Loss: -0.004082, Val Loss: 0.048059
+AUC-ROC: 0.7421, Precision: 0.5167, Recall: 0.9195, F1-Score: 0.6616
+Learning Rate: 0.000514, KLD Weight: 0.0019
+Epoch duration: 332.85s, Estimated remaining: 91.0 min
+------------------------------------------------------------
+
+🧾 Epoch 15/30
+Train Loss: -0.011802, Val Loss: 0.041161
+AUC-ROC: 0.7415, Precision: 0.5111, Recall: 0.9107, F1-Score: 0.6548
+Learning Rate: 0.000460, KLD Weight: 0.0020
+Epoch duration: 330.82s, Estimated remaining: 85.1 min
+------------------------------------------------------------
+
+🧾 Epoch 16/30
+Train Loss: -0.016631, Val Loss: 0.041282
+AUC-ROC: 0.7662, Precision: 0.5441, Recall: 0.8926, F1-Score: 0.6761
+Learning Rate: 0.000405, KLD Weight: 0.0020
+Epoch duration: 330.92s, Estimated remaining: 79.3 min
+------------------------------------------------------------

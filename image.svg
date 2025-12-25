@@ -1,0 +1,60 @@
+<svg width="900" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300">
+  <!-- Định nghĩa gradient và mũi tên -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4CAF50" />
+      <stop offset="100%" stop-color="#2E7D32" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2196F3" />
+      <stop offset="100%" stop-color="#0D47A1" />
+    </linearGradient>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9800" />
+      <stop offset="100%" stop-color="#E65100" />
+    </linearGradient>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9C27B0" />
+      <stop offset="100%" stop-color="#6A1B9A" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- Các bước trong quy trình -->
+  <rect x="50" y="120" width="120" height="60" rx="10" fill="url(#grad1)"/>
+  <text x="110" y="155" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Dữ liệu thô</text>
+  
+  <rect x="200" y="120" width="120" height="60" rx="10" fill="url(#grad2)"/>
+  <text x="260" y="155" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Tiền xử lý</text>
+  
+  <rect x="350" y="120" width="120" height="60" rx="10" fill="url(#grad3)"/>
+  <text x="410" y="150" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Huấn luyện</text>
+  <text x="410" y="170" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">VAE</text>
+  
+  <rect x="500" y="120" width="120" height="60" rx="10" fill="url(#grad4)"/>
+  <text x="560" y="150" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Huấn luyện</text>
+  <text x="560" y="170" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">VAE-GAN</text>
+  
+  <rect x="650" y="120" width="120" height="60" rx="10" fill="#F44336"/>
+  <text x="710" y="155" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Phát hiện</text>
+  
+  <rect x="350" y="220" width="120" height="60" rx="10" fill="#607D8B"/>
+  <text x="410" y="255" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Xác thực</text>
+  
+  <rect x="500" y="220" width="120" height="60" rx="10" fill="#795548"/>
+  <text x="560" y="255" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">Đánh giá</text>
+
+  <!-- Mũi tên kết nối -->
+  <path d="M170 150 L200 150" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M320 150 L350 150" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M470 150 L500 150" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M620 150 L650 150" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M710 180 L710 220 L410 220" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M470 250 L500 250" stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  
+  <!-- Mũi tên feedback -->
+  <path d="M620 250 Q 750 300 620 180" stroke="#FFC107" stroke-width="2" fill="none" stroke-dasharray="5,5" marker-end="url(#arrow)"/>
+  <text x="700" y="250" text-anchor="middle" fill="#FF5722" font-family="Arial" font-size="12">Feedback</text>
+</svg>

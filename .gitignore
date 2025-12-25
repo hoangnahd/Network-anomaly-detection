@@ -1,0 +1,8 @@
+*.csv
+*.pkl
+dataset/
+MachineLearningCSV/
+train_test_ids_2018/
+checkpoints/
+wandb/
+__pycache__/
